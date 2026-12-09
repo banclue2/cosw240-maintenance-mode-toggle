@@ -5,6 +5,7 @@ This project is a plugin that blocks users who are not logged in from viewing th
 **Type:** Plugin
 **Author:** Rosana May
 **Course:** COSW 240
+**Link to Site** Placeholder.
 
 ## Overview
 
@@ -18,9 +19,17 @@ This plugin blocks users who are not logged in from viewing the front end view o
 
 ## How It Will Work
 
-### For the User
+### Installation
 
-Users will find this in the plugins store. They can turn the plugin off and on which affects what logged-out users will see on the website. If it is on, logged-out users will see a "Coming Soon" message.
+Users can find this in the plugins store by searching up "Maintenance Mode Toggle". Click install and the plugin can be found in your plugins section.
+
+### Usage
+
+The user can turn the plugin off and on which affects what logged-out users will see on the website. If it is on, logged-out users will see a "Coming Soon" message.
+
+### Screenshot
+
+Placeholder.
 
 ### Behind the Scenes
 
