@@ -5,7 +5,7 @@ This project is a plugin that blocks users who are not logged in from viewing th
 **Type:** Plugin
 **Author:** Rosana May
 **Course:** COSW 240
-**Link to Site** Placeholder.
+**Link to Site** https://banclue.great-site.net/wordpress/
 
 ## Overview
 
@@ -29,7 +29,7 @@ The user can turn the plugin off and on which affects what logged-out users will
 
 ### Screenshot
 
-Placeholder.
+<img href="working.png" alt="Demonstration image showing a coming soon page." />
 
 ### Behind the Scenes
 
