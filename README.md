@@ -29,7 +29,7 @@ The user can turn the plugin off and on which affects what logged-out users will
 
 ### Screenshot
 
-<img href="working.png" alt="Demonstration image showing a coming soon page." />
+<img src="working.png" alt="Demonstration image showing a coming soon page." />
 
 ### Behind the Scenes
 
