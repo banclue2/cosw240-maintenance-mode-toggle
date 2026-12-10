@@ -5,6 +5,7 @@ This project is a plugin that blocks users who are not logged in from viewing th
 **Type:** Plugin
 **Author:** Rosana May
 **Course:** COSW 240
+**Link to Site** https://banclue.great-site.net/wordpress/
 
 ## Overview
 
@@ -18,9 +19,17 @@ This plugin blocks users who are not logged in from viewing the front end view o
 
 ## How It Will Work
 
-### For the User
+### Installation
 
-Users will find this in the plugins store. They can turn the plugin off and on which affects what logged-out users will see on the website. If it is on, logged-out users will see a "Coming Soon" message.
+Users can find this in the plugins store by searching up "Maintenance Mode Toggle". Click install and the plugin can be found in your plugins section.
+
+### Usage
+
+The user can turn the plugin off and on which affects what logged-out users will see on the website. If it is on, logged-out users will see a "Coming Soon" message.
+
+### Screenshot
+
+<img src="working.png" alt="Demonstration image showing a coming soon page." />
 
 ### Behind the Scenes
 
@@ -37,10 +46,10 @@ cosw240-maintenance-mode-toggle/
 
 ## Project Milestones
 
-- [ ] Write the project plan in README.md
-- [ ] Create "Coming Soon" message
-- [ ] Set up redirect for logged-out users
-- [ ] Finish project and turn it into a plugin
+- [x] Write the project plan in README.md
+- [x] Create "Coming Soon" message
+- [x] Set up redirect for logged-out users
+- [x] Finish project and turn it into a plugin
 
 ## Questions and Challenges
 
@@ -69,3 +78,6 @@ cosw240-maintenance-mode-toggle.php: Provides basic information about the plugin
 
 ## Next Milestone
 Add in redirects.
+
+## Alpha Status
+The plugin works correctly. Now all I need to do is style it.
