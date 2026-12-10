@@ -17,7 +17,7 @@ function redirect_user() {
 
 if ( !is_user_logged_in() && !is_page( 'coming-soon' ) ) {
 
-wp_redirect( 'http://cosw240.local/coming-soon/' );
+wp_redirect( 'https://banclue.great-site.net/wordpress/coming-soon/' );
 
 exit;
 
